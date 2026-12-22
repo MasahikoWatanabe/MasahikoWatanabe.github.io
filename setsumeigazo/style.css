@@ -42,7 +42,7 @@ h1{font-size:36px;line-height:1.25;margin:8px 0 12px;letter-spacing:.01em}
 h2{font-size:22px;line-height:1.4;margin:0 0 14px}
 p,li{max-width:68ch}
 p{margin:0 0 10px}
-ul{margin:0 0 10px;padding-left:1.3em}
+ul,ol{margin:0 0 10px;padding-left:1.4em}
 a{color:var(--acc)}
 .lead{font-size:16px;color:var(--mut);margin-bottom:20px}
 .mut{color:var(--mut);font-size:14px}
@@ -59,7 +59,7 @@ dd{margin:6px 0 0}
 
 /* 画面写真 */
 .shot{padding:8px;margin:4px 0 18px}
-.shot img{display:block;width:100%;border-radius:14px}
+.shot img{display:block;width:100%;height:auto;border-radius:14px}
 
 /* ボタン */
 .actions{display:flex;flex-wrap:wrap;gap:10px;margin:2px 0 8px}

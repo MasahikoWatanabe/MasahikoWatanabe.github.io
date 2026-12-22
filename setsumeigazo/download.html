@@ -1,39 +1,40 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ダウンロード｜説明画像メーカー</title>
-<meta name="description" content="説明画像メーカーの App Store 外の版。">
+<meta name="description" content="説明画像メーカー（Mac アプリ・無料）のダウンロードとインストール方法。">
 <link rel="stylesheet" href="style.css"></head><body>
 <header><div class="bar glass"><img src="icon.png" alt=""><a class="name" href="./">説明画像メーカー</a>
-<nav><a href="https://docs.google.com/forms/d/e/1FAIpQLSe1tqNIGj7Men_BLMn0KWPkD7JlTOpixkM5ce29jl24UYnJ7A/viewform">サポート</a><a href="download.html" aria-current="page">ダウンロード</a><a href="privacy.html">プライバシー</a></nav></div></header>
+<nav><a href="download.html" aria-current="page">ダウンロード</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSe1tqNIGj7Men_BLMn0KWPkD7JlTOpixkM5ce29jl24UYnJ7A/viewform">ご意見</a><a href="privacy.html">プライバシー</a></nav></div></header>
 <main><div class="wrap">
 <h1>ダウンロード</h1>
-<p class="lead">App Store を使えない環境向けの版です。機能は同じで、無料です。通常は自動で更新される App Store 版を推奨します。</p>
+<p class="lead">App Store を使わずに入れられます。無料で、すべての機能を使えます。</p>
+<div class="actions"><a class="btn" href="SetsumeiGazo-1.0.dmg" download>バージョン 1.0 をダウンロード</a></div>
+<p class="mut">約 3.1 MB・macOS 14 以降・Apple の公証済み（Apple によるマルウェアのチェックを通過）</p>
 
 <section class="card">
-<div class="actions"><a class="btn" href="SetsumeiGazo-1.0.dmg" download>説明画像メーカー 1.0 をダウンロード</a></div>
-<p class="mut">.dmg・約 3.1 MB・macOS 14 以降・Apple の公証済み</p>
-</section>
-
-<section class="card">
-<h2>インストール</h2>
+<h2>インストール方法</h2>
 <ol>
 <li>ダウンロードした「SetsumeiGazo-1.0.dmg」を開く</li>
-<li>アプリのアイコンを「アプリケーション」フォルダーへドラッグ</li>
-<li>「アプリケーション」から起動。初回に確認が出たら「開く」を選ぶ</li>
+<li>アプリのアイコンを「アプリケーション」フォルダーにドラッグ</li>
+<li>「アプリケーション」から起動。確認が出たら「開く」を押す</li>
 </ol>
 </section>
 
 <section class="card">
-<h2>App Store 版との違い</h2>
-<ul>
-<li>自動更新されません。新しい版はこのページから入れ直してください。</li>
-<li>「応援」は App Store の決済ではなく、外部サービス OFUSE のページを開きます。</li>
-</ul>
+<h2>アップデート</h2>
+<p>自動ではアップデートされません。新しいバージョンはこのページでリリースするので、改めてダウンロードしてください。</p>
 </section>
 
 <section class="card">
-<h2>ファイルの検証（任意）</h2>
-<p>ターミナルで <code>shasum -a 256 ~/Downloads/SetsumeiGazo-1.0.dmg</code> を実行し、次の値と一致すれば改ざんされていません。</p>
+<h2>応援</h2>
+<p>アプリの「応援」を押すと、外部サービス OFUSE のページが開きます。応援は任意で、機能は変わりません。</p>
+</section>
+
+<section class="card">
+<h2>ファイルの確認（任意）</h2>
+<p>ファイルが改ざんされていないかを確認したい方向けです。Mac の「ターミナル」に次の文字を貼り付けて、return キーを押してください。</p>
+<p><code>shasum -a 256 ~/Downloads/SetsumeiGazo-1.0.dmg</code></p>
+<p>表示された英数字が次と同じなら OK です。</p>
 <p><code>b2c8775dfa6030646c9be604619015123455e4e4dac1e73efb7af265fcd737e3</code></p>
 </section>
 </div></main>
